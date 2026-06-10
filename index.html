@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hem Narayan Chaulagain | Designer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#070a12;
+color:#eaeaea;
+overflow-x:hidden;
+}
+
+/* 🌌 GRADIENT BACKGROUND */
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%, #4da3ff22, transparent 40%),
+radial-gradient(circle at 80% 30%, #a855f722, transparent 40%),
+radial-gradient(circle at 50% 80%, #22c55e18, transparent 45%),
+linear-gradient(180deg,#05060a,#070a12);
+z-index:-5;
+}
+
+/* ✨ FLOATING SHAPES */
+.shape{
+position:fixed;
+opacity:0.15;
+z-index:-4;
+animation:float 10s infinite ease-in-out;
+}
+
+/* circles */
+.circle{
+width:80px;
+height:80px;
+border-radius:50%;
+background:#4da3ff;
+}
+
+/* squares */
+.square{
+width:70px;
+height:70px;
+background:#a855f7;
+transform:rotate(45deg);
+}
+
+/* small dots */
+.dot{
+width:10px;
+height:10px;
+border-radius:50%;
+background:#22c55e;
+}
+
+@keyframes float{
+0%{transform:translateY(0) rotate(0deg);}
+50%{transform:translateY(-60px) rotate(180deg);}
+100%{transform:translateY(0) rotate(360deg);}
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:15px 40px;
+background:rgba(0,0,0,0.35);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,0.06);
+z-index:1000;
+}
+
+nav h2{
+font-size:15px;
+}
+
+nav a{
+margin:0 10px;
+text-decoration:none;
+color:#eaeaea;
+font-size:13px;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero img{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid rgba(255,255,255,0.15);
+}
+
+.hero h1{
+font-size:44px;
+margin-top:18px;
+background:linear-gradient(90deg,#4da3ff,#a855f7,#22c55e);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{
+margin-top:10px;
+color:#9ca3af;
+}
+
+/* BUTTON */
+.btn{
+margin-top:20px;
+padding:12px 26px;
+border-radius:30px;
+border:none;
+background:linear-gradient(90deg,#4da3ff,#a855f7);
+color:white;
+cursor:pointer;
+}
+
+/* SECTIONS */
+section{
+padding:90px 12%;
+}
+
+.title{
+font-size:22px;
+margin-bottom:20px;
+border-left:4px solid #4da3ff;
+padding-left:10px;
+}
+
+/* CARDS */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:18px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:20px;
+border-radius:14px;
+backdrop-filter:blur(15px);
+}
+
+p,li{
+color:#b5b5b5;
+font-size:14px;
+line-height:1.7;
+}
+
+ul{padding-left:18px;}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:40px;
+font-size:12px;
+color:#777;
+border-top:1px solid rgba(255,255,255,0.06);
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🌌 BACKGROUND -->
+<div class="bg"></div>
+
+<!-- ✨ SHAPES -->
+<div class="shape circle" style="top:10%;left:5%;"></div>
+<div class="shape square" style="top:20%;right:10%;"></div>
+<div class="shape circle" style="bottom:15%;left:20%;"></div>
+<div class="shape square" style="bottom:10%;right:25%;"></div>
+<div class="shape dot" style="top:50%;left:70%;"></div>
+<div class="shape dot" style="top:70%;left:10%;"></div>
+
+<!-- NAV -->
+<nav>
+<h2>Hem Portfolio</h2>
+<div>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<img src="image.jpg">
+<h1>Hem Narayan Chaulagain</h1>
+<p>Student • Learner • Future Professional • Entrepreneur Mindset</p>
+<button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+Explore Portfolio
+</button>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="title">Personal Information</h2>
+
+<div class="grid">
+<div class="card">
+<p><b>Full Name:</b> Hem Narayan Chaulagain</p>
+<p><b>Date of Birth:</b> 2007-07-09 (2064-03-25 B.S.)</p>
+<p><b>Nationality:</b> Nepali</p>
+<p><b>Address:</b> Kundahar, Pokhara-13, Kaski, Nepal</p>
+<p><b>Phone:</b> +977 9861766357</p>
+<p><b>Email:</b> chaulagairajesh920@gmail.com</p>
+</div>
+
+<div class="card">
+<h3>Career Objective</h3>
+<p>A motivated and dedicated +2 graduate seeking opportunities to build skills, gain experience, and grow into a successful professional.</p>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2 class="title">Educational Qualification</h2>
+
+<div class="grid">
+<div class="card">
+<h3>SEE</h3>
+<p>Shree Bhadrakali Secondary School</p>
+<p>GPA: 3.30 (A Grade)</p>
+</div>
+
+<div class="card">
+<h3>+2 Management</h3>
+<p>Shree Amarshing Secondary School</p>
+<p>Completed: 2026 (Results Awaited)</p>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2 class="title">Skills</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Computer Skills</h3>
+<ul>
+<li>MS Word</li>
+<li>MS Excel</li>
+<li>MS PowerPoint</li>
+<li>Internet & Email</li>
+<li>Basic Computer Knowledge</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Professional Skills</h3>
+<ul>
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Problem Solving</li>
+<li>Time Management</li>
+<li>Quick Learning</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<h2 class="title">Training & Experience</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Training</h3>
+<ul>
+<li>Motorcycle License Holder</li>
+<li>Personality Development Training</li>
+<li>Computer & Social Media Training</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Work Experience</h3>
+<ul>
+<li>Ice Tea Marketing & Promotion</li>
+<li>Customer Communication Experience</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Sports</h3>
+<ul>
+<li>Futsal Winner</li>
+<li>Leadership & Discipline</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2 class="title">Languages & Contact</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Languages</h3>
+<ul>
+<li>Nepali – Fluent</li>
+<li>English – Intermediate</li>
+<li>Hindi – Basic</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Hobbies</h3>
+<ul>
+<li>Technology</li>
+<li>Finance Learning</li>
+<li>Sports</li>
+<li>Personal Growth</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Reference</h3>
+<p>Mr. Indra Bhusal</p>
+<p>Coordinator, Amarshing School</p>
+<p>Phone: 9846299200</p>
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Hem Narayan Chaulagain • Designed Portfolio
+</footer>
+
+</body>
+  </html>
